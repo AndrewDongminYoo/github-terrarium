@@ -1,10 +1,10 @@
 {
   "current_traits": {
     "forks": 38,
-    "issues": 247,
-    "prs": 748,
+    "issues": 159,
+    "prs": 580,
     "reviews": 0,
-    "stars": 140
+    "stars": 141
   },
   "days": {
     "2026-10-18": {
@@ -166,7 +166,7 @@
       "new_fork_units": 0,
       "new_star_units": 0,
       "popularity_xp_awarded": 0,
-      "prs": 25,
+      "prs": 24,
       "reviews": 0
     },
     "2026-11-05": {
@@ -175,61 +175,61 @@
       "new_fork_units": 0,
       "new_star_units": 0,
       "popularity_xp_awarded": 0,
-      "prs": 99,
+      "prs": 94,
       "reviews": 0
     },
     "2026-11-06": {
       "activity_xp_awarded": 75,
-      "issues": 5,
+      "issues": 0,
       "new_fork_units": 0,
       "new_star_units": 0,
       "popularity_xp_awarded": 0,
-      "prs": 10,
+      "prs": 6,
       "reviews": 0
     },
     "2026-11-07": {
       "activity_xp_awarded": 66,
-      "issues": 2,
+      "issues": 1,
       "new_fork_units": 0,
       "new_star_units": 0,
       "popularity_xp_awarded": 0,
-      "prs": 10,
+      "prs": 7,
       "reviews": 0
     },
     "2026-11-08": {
       "activity_xp_awarded": 75,
-      "issues": 48,
+      "issues": 41,
       "new_fork_units": 0,
       "new_star_units": 0,
       "popularity_xp_awarded": 0,
-      "prs": 27,
+      "prs": 22,
       "reviews": 0
     },
     "2026-11-09": {
       "activity_xp_awarded": 75,
-      "issues": 5,
+      "issues": 4,
+      "new_fork_units": 0,
+      "new_star_units": 0,
+      "popularity_xp_awarded": 0,
+      "prs": 31,
+      "reviews": 0
+    },
+    "2026-11-10": {
+      "activity_xp_awarded": 75,
+      "issues": 2,
       "new_fork_units": 0,
       "new_star_units": 0,
       "popularity_xp_awarded": 0,
       "prs": 38,
       "reviews": 0
     },
-    "2026-11-10": {
-      "activity_xp_awarded": 75,
-      "issues": 9,
-      "new_fork_units": 0,
-      "new_star_units": 0,
-      "popularity_xp_awarded": 0,
-      "prs": 47,
-      "reviews": 0
-    },
     "2026-11-11": {
       "activity_xp_awarded": 69,
-      "issues": 3,
+      "issues": 1,
       "new_fork_units": 0,
       "new_star_units": 0,
       "popularity_xp_awarded": 0,
-      "prs": 18,
+      "prs": 15,
       "reviews": 0
     },
     "2026-11-12": {
@@ -243,11 +243,11 @@
     },
     "2026-11-13": {
       "activity_xp_awarded": 75,
-      "issues": 6,
+      "issues": 3,
       "new_fork_units": 0,
       "new_star_units": 0,
       "popularity_xp_awarded": 0,
-      "prs": 31,
+      "prs": 19,
       "reviews": 0
     },
     "2026-11-14": {
@@ -256,16 +256,16 @@
       "new_fork_units": 0,
       "new_star_units": 0,
       "popularity_xp_awarded": 0,
-      "prs": 14,
+      "prs": 6,
       "reviews": 0
     },
     "2026-11-15": {
       "activity_xp_awarded": 75,
-      "issues": 10,
+      "issues": 8,
       "new_fork_units": 0,
       "new_star_units": 0,
       "popularity_xp_awarded": 0,
-      "prs": 28,
+      "prs": 13,
       "reviews": 0
     },
     "2026-11-16": {
@@ -274,7 +274,7 @@
       "new_fork_units": 0,
       "new_star_units": 0,
       "popularity_xp_awarded": 0,
-      "prs": 19,
+      "prs": 11,
       "reviews": 0
     },
     "2026-11-17": {
@@ -283,7 +283,7 @@
       "new_fork_units": 0,
       "new_star_units": 0,
       "popularity_xp_awarded": 0,
-      "prs": 18,
+      "prs": 15,
       "reviews": 0
     },
     "2026-11-18": {
@@ -292,34 +292,34 @@
       "new_fork_units": 0,
       "new_star_units": 0,
       "popularity_xp_awarded": 0,
-      "prs": 10,
+      "prs": 5,
       "reviews": 0
     },
     "2026-11-19": {
       "activity_xp_awarded": 75,
-      "issues": 11,
+      "issues": 4,
       "new_fork_units": 0,
       "new_star_units": 0,
       "popularity_xp_awarded": 0,
-      "prs": 23,
+      "prs": 17,
       "reviews": 0
     },
     "2026-11-20": {
       "activity_xp_awarded": 69,
-      "issues": 3,
+      "issues": 1,
       "new_fork_units": 0,
       "new_star_units": 1,
       "popularity_xp_awarded": 2,
-      "prs": 15,
+      "prs": 11,
       "reviews": 0
     },
     "2026-11-21": {
       "activity_xp_awarded": 75,
-      "issues": 8,
+      "issues": 3,
       "new_fork_units": 0,
       "new_star_units": 0,
       "popularity_xp_awarded": 0,
-      "prs": 25,
+      "prs": 20,
       "reviews": 0
     },
     "2026-11-22": {
@@ -328,34 +328,34 @@
       "new_fork_units": 0,
       "new_star_units": 0,
       "popularity_xp_awarded": 0,
-      "prs": 39,
+      "prs": 32,
       "reviews": 0
     },
     "2026-11-23": {
       "activity_xp_awarded": 75,
-      "issues": 25,
+      "issues": 1,
       "new_fork_units": 0,
       "new_star_units": 2,
       "popularity_xp_awarded": 4,
-      "prs": 16,
+      "prs": 11,
       "reviews": 0
     },
     "2026-11-24": {
       "activity_xp_awarded": 75,
-      "issues": 12,
+      "issues": 0,
       "new_fork_units": 0,
       "new_star_units": 1,
       "popularity_xp_awarded": 2,
-      "prs": 10,
+      "prs": 7,
       "reviews": 0
     },
     "2026-11-25": {
       "activity_xp_awarded": 63,
-      "issues": 1,
+      "issues": 0,
       "new_fork_units": 0,
       "new_star_units": 0,
       "popularity_xp_awarded": 0,
-      "prs": 6,
+      "prs": 3,
       "reviews": 0
     },
     "2026-11-26": {
@@ -364,34 +364,34 @@
       "new_fork_units": 0,
       "new_star_units": 0,
       "popularity_xp_awarded": 0,
-      "prs": 9,
+      "prs": 5,
       "reviews": 0
     },
     "2026-11-27": {
       "activity_xp_awarded": 75,
-      "issues": 18,
+      "issues": 17,
       "new_fork_units": 0,
       "new_star_units": 0,
       "popularity_xp_awarded": 0,
-      "prs": 74,
+      "prs": 67,
       "reviews": 0
     },
     "2026-11-28": {
       "activity_xp_awarded": 75,
-      "issues": 9,
+      "issues": 6,
       "new_fork_units": 0,
       "new_star_units": 0,
       "popularity_xp_awarded": 0,
-      "prs": 25,
+      "prs": 19,
       "reviews": 0
     },
     "2026-11-29": {
       "activity_xp_awarded": 75,
-      "issues": 35,
+      "issues": 32,
       "new_fork_units": 0,
       "new_star_units": 0,
       "popularity_xp_awarded": 0,
-      "prs": 21,
+      "prs": 15,
       "reviews": 0
     },
     "2026-11-30": {
@@ -400,7 +400,7 @@
       "new_fork_units": 0,
       "new_star_units": 1,
       "popularity_xp_awarded": 2,
-      "prs": 24,
+      "prs": 20,
       "reviews": 0
     },
     "2026-12-01": {
@@ -409,21 +409,39 @@
       "new_fork_units": 0,
       "new_star_units": 0,
       "popularity_xp_awarded": 0,
-      "prs": 28,
+      "prs": 24,
       "reviews": 0
     },
     "2026-12-02": {
-      "activity_xp_awarded": 0,
-      "issues": null,
+      "activity_xp_awarded": 75,
+      "issues": 6,
       "new_fork_units": 0,
       "new_star_units": 0,
       "popularity_xp_awarded": 0,
+      "prs": 5,
+      "reviews": 0
+    },
+    "2026-12-03": {
+      "activity_xp_awarded": 60,
+      "issues": 0,
+      "new_fork_units": 0,
+      "new_star_units": 0,
+      "popularity_xp_awarded": 0,
+      "prs": 16,
+      "reviews": 0
+    },
+    "2026-12-04": {
+      "activity_xp_awarded": 0,
+      "issues": null,
+      "new_fork_units": 0,
+      "new_star_units": 1,
+      "popularity_xp_awarded": 2,
       "prs": null,
       "reviews": null
     }
   },
-  "last_complete_activity_day": "2026-12-01",
-  "last_popularity_observation_day": "2026-12-02",
+  "last_complete_activity_day": "2026-12-03",
+  "last_popularity_observation_day": "2026-12-04",
   "recovery_target": null,
   "repository_watermarks": {
     "R_kgDOGGcHxw": {
@@ -764,7 +782,7 @@
     },
     "R_kgDOV92_dg": {
       "forks": 0,
-      "stars": 0
+      "stars": 1
     },
     "R_kgDOVA-KhA": {
       "forks": 0,
