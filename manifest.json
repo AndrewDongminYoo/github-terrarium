@@ -1,14 +1,14 @@
 {
-  "complete_activity_day": "2026-12-03",
+  "complete_activity_day": "2026-12-04",
   "manifest_version": 1,
   "renderer_version": 3,
   "schema_version": 1,
   "scoring_version": 1,
   "sha256": {
-    "state.json": "a12f01a11f3622c66fb9c5ca203b92575ff21d8c18e57b3fc4a3377eb7a54687",
-    "terrarium.svg": "823e2ea5338ea66b712292792ef41616c84146105617f3a771eba875d2e731c0"
+    "state.json": "1fd13180700c53c3ee901ff1f0e6e8a38e1c8b1fa28b0df82d1aa5712c0df0a0",
+    "terrarium.svg": "d4425dfd5f21d091e0c73edc2f890e3dbd0718582473ac778be02d05df220411"
   },
   "source_commit": "c051b33d1476ea6e2f87b5c2e13e3bb2d8b2ac35",
-  "stock_observation_day": "2026-12-04",
+  "stock_observation_day": "2026-12-05",
   "subject_id": "MDQ6VXNlcjgyOTk5NzE1"
 }

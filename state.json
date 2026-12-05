@@ -1,8 +1,8 @@
 {
   "current_traits": {
     "forks": 38,
-    "issues": 159,
-    "prs": 580,
+    "issues": 164,
+    "prs": 565,
     "reviews": 0,
     "stars": 141
   },
@@ -431,17 +431,26 @@
       "reviews": 0
     },
     "2026-12-04": {
-      "activity_xp_awarded": 0,
-      "issues": null,
+      "activity_xp_awarded": 75,
+      "issues": 5,
       "new_fork_units": 0,
       "new_star_units": 1,
       "popularity_xp_awarded": 2,
+      "prs": 9,
+      "reviews": 0
+    },
+    "2026-12-05": {
+      "activity_xp_awarded": 0,
+      "issues": null,
+      "new_fork_units": 0,
+      "new_star_units": 0,
+      "popularity_xp_awarded": 0,
       "prs": null,
       "reviews": null
     }
   },
-  "last_complete_activity_day": "2026-12-03",
-  "last_popularity_observation_day": "2026-12-04",
+  "last_complete_activity_day": "2026-12-04",
+  "last_popularity_observation_day": "2026-12-05",
   "recovery_target": null,
   "repository_watermarks": {
     "R_kgDOGGcHxw": {
@@ -829,6 +838,10 @@
       "stars": 0
     },
     "R_kgDOVftvzg": {
+      "forks": 0,
+      "stars": 0
+    },
+    "R_kgDOWFZvjQ": {
       "forks": 0,
       "stars": 0
     }
