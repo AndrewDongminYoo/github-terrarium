@@ -1,10 +1,10 @@
 {
   "current_traits": {
     "forks": 38,
-    "issues": 182,
-    "prs": 572,
+    "issues": 193,
+    "prs": 570,
     "reviews": 0,
-    "stars": 141
+    "stars": 142
   },
   "days": {
     "2026-10-18": {
@@ -629,17 +629,26 @@
       "reviews": 0
     },
     "2026-12-26": {
-      "activity_xp_awarded": 0,
-      "issues": null,
+      "activity_xp_awarded": 51,
+      "issues": 11,
       "new_fork_units": 0,
       "new_star_units": 0,
       "popularity_xp_awarded": 0,
+      "prs": 3,
+      "reviews": 0
+    },
+    "2026-12-27": {
+      "activity_xp_awarded": 0,
+      "issues": null,
+      "new_fork_units": 0,
+      "new_star_units": 1,
+      "popularity_xp_awarded": 2,
       "prs": null,
       "reviews": null
     }
   },
-  "last_complete_activity_day": "2026-12-25",
-  "last_popularity_observation_day": "2026-12-26",
+  "last_complete_activity_day": "2026-12-26",
+  "last_popularity_observation_day": "2026-12-27",
   "recovery_target": null,
   "repository_watermarks": {
     "R_kgDOGGcHxw": {
@@ -928,7 +937,7 @@
     },
     "R_kgDOUGnwLg": {
       "forks": 0,
-      "stars": 1
+      "stars": 2
     },
     "R_kgDOUIjKKg": {
       "forks": 0,
@@ -1047,6 +1056,10 @@
       "stars": 0
     },
     "R_kgDOWheScw": {
+      "forks": 0,
+      "stars": 0
+    },
+    "R_kgDOWjEkmQ": {
       "forks": 0,
       "stars": 0
     }
